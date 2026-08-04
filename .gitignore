@@ -1,0 +1,24 @@
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# Visual Studio Code
+.vscode/
+
+# Usuario
+*.user
+*.suo
+
+# Logs
+*.log
+
+# NuGet
+packages/
+
+# Base de datos local
+*.db
+*.db-shm
+*.db-wal
